@@ -1,3 +1,7 @@
+## Git workflow
+
+I'm the only developer on this repo. Commit directly to `main`; don't create feature branches.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
